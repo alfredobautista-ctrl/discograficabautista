@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Multimedia | Sonido &amp; Ritmo</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23111827' stroke='%23f59e0b' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='10' fill='%23ec4899'/%3E%3Ccircle cx='32' cy='32' r='3.5' fill='%23ffffff'/%3E%3C/svg%3E">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Iconos -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Hoja de estilos -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="secondary-page" id="top-sec">
+
+  <!-- Animación de confeti -->
+  <div class="confetti-layer" aria-hidden="true">
+    <span class="piece p1"></span>
+    <span class="piece p2"></span>
+    <span class="piece p3"></span>
+    <span class="piece p4"></span>
+    <span class="piece p5"></span>
+    <span class="piece p6"></span>
+    <span class="piece p7"></span>
+    <span class="piece p8"></span>
+    <span class="piece p9"></span>
+    <span class="piece p10"></span>
+    <span class="piece p11"></span>
+    <span class="piece p12"></span>
+  </div>
+
+  <!-- Menú principal, submenú y retorno a la página principal -->
+  <header class="navbar">
+    <div class="brand">
+      <i class="fa-solid fa-music"></i>
+      <span>Sonido &amp; Ritmo</span>
+    </div>
+
+    <nav class="nav-menu">
+      <a href="index.html"><i class="fa-solid fa-house"></i> Página Principal</a>
+
+      <div class="dropdown">
+        <a href="#top-sec" class="active">Submenú <i class="fa-solid fa-caret-down"></i></a>
+        <div class="dropdown-content">
+          <a href="#galeria">Galería de Música</a>
+          <a href="#videos">Video IA y YouTube</a>
+          <a href="index.html#contacto">Ir a Contacto</a>
+        </div>
+      </div>
+
+      <a href="index.html#secciones">Secciones Principales</a>
+    </nav>
+  </header>
+
+  <!-- Encabezado con degradado lineal -->
+  <section class="sec-hero">
+    <div class="container">
+      <span class="tag">Página Secundaria • Visual y Audiovisual</span>
+      <h1>Galería y Videos Musicales</h1>
+      <p>Imágenes del entorno musical, un video generado con inteligencia artificial y un video de YouTube.</p>
+
+      <div class="hero-actions">
+        <a href="index.html" class="btn btn-light">← Regresar a Página Principal</a>
+        <a href="#galeria" class="btn btn-outline">Ir a Galería</a>
+        <a href="#videos" class="btn btn-outline">Ir a Videos</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galería de 6 imágenes (mínimo 5) -->
+  <section id="galeria" class="container sec-section">
+    <h2 class="heading light-heading">Galería Musical (6 Imágenes)</h2>
+    <p class="subheading light-sub">Instrumentos, grabación y presentaciones en vivo.</p>
+
+    <div class="gallery-6">
+      <figure class="photo-card">
+        <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=800&q=80" alt="Micrófono en estudio">
+        <figcaption>Grabación en Cabina</figcaption>
+      </figure>
+
+      <figure class="photo-card">
+        <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=800&q=80" alt="Consola de audio">
+        <figcaption>Consola y Mezcla</figcaption>
+      </figure>
+
+      <figure class="photo-card">
+        <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=800&q=80" alt="Concierto en vivo">
+        <figcaption>Escenario y Luces</figcaption>
+      </figure>
+
+      <figure class="photo-card">
+        <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=800&q=80" alt="Instrumentos musicales">
+        <figcaption>Instrumentos y Ritmo</figcaption>
+      </figure>
+
+      <figure class="photo-card">
+        <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=800&q=80" alt="Mezcla DJ y producción">
+        <figcaption>Producción Electrónica</figcaption>
+      </figure>
+
+      <figure class="photo-card">
+        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=800&q=80" alt="Artista en escena">
+        <figcaption>Presentación en Vivo</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Dos videos: 1 generado con IA + 1 de YouTube -->
+  <section id="videos" class="container sec-section">
+    <h2 class="heading light-heading">Videos: IA y YouTube</h2>
+    <p class="subheading light-sub">Reproductor para tu video generado por IA y video embebido de YouTube.</p>
+
+    <div class="videos-2">
+      <!-- Video generado con inteligencia artificial -->
+      <div class="video-panel">
+        <h3><i class="fa-solid fa-wand-magic-sparkles"></i> Video Generado con IA</h3>
+        <p>Coloca tu archivo como <code>video-ia.mp4</code> en esta carpeta (tiene respaldo automático si aún no lo agregas).</p>
+        <video controls poster="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=800&q=80">
+          <source src="video-ia.mp4" type="video/mp4">
+          <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+          Tu navegador no soporta video HTML5.
+        </video>
+      </div>
+
+      <!-- Video de YouTube -->
+      <div class="video-panel">
+        <h3><i class="fa-brands fa-youtube"></i> Video de YouTube</h3>
+        <p>Música y ambiente de estudio desde YouTube.</p>
+        <div class="video-responsive">
+          <iframe
+            src="https://www.youtube.com/embed/jfKfPfyJRdk"
+            title="Video musical en YouTube"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </div>
+
+    <!-- Retorno claro a la página principal y al menú -->
+    <div class="hero-actions bottom-actions">
+      <a href="index.html" class="btn btn-light"><i class="fa-solid fa-arrow-left"></i> Regresar a la Página Principal</a>
+      <a href="#top-sec" class="btn btn-outline"><i class="fa-solid fa-arrow-up"></i> Volver al Menú</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-meta"><strong>Bautista López Alfredo</strong> • Correo institucional: <strong>lfredo.bautista</strong> • Página Secundaria</p>
+    </div>
+  </footer>
+
+</body>
+</html>
